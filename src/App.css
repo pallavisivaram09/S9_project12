@@ -1,0 +1,144 @@
+/* ===== Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ===== Background ===== */
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #0f0f0f, #1a001f, #220033);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #ffffff;
+}
+
+/* ===== Wrapper ===== */
+.wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===== Overlay ===== */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===== 3D Card ===== */
+.modal,
+.dashboard {
+  width: 370px;
+  padding: 50px;
+  border-radius: 24px;
+  text-align: center;
+
+  background: linear-gradient(145deg, #1a001f, #120016);
+
+  box-shadow:
+    12px 12px 30px rgba(0, 0, 0, 0.7),
+    -4px -4px 15px rgba(150, 0, 255, 0.08);
+
+  transition: all 0.35s ease;
+}
+
+.modal:hover,
+.dashboard:hover {
+  transform: translateY(-6px);
+  box-shadow:
+    16px 16px 40px rgba(0, 0, 0, 0.8),
+    -6px -6px 20px rgba(180, 0, 255, 0.12);
+}
+
+/* ===== Titles ===== */
+.modal h2,
+.dashboard h1 {
+  margin-bottom: 24px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: #d580ff;
+}
+
+/* ===== Inputs ===== */
+input {
+  width: 100%;
+  padding: 13px;
+  margin: 12px 0;
+  border-radius: 12px;
+  border: 1px solid #2e0035;
+  background: #140018;
+  color: #ffffff;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+input:focus {
+  border-color: #b84dff;
+  outline: none;
+  box-shadow: 0 0 10px rgba(184, 77, 255, 0.25);
+}
+
+/* ===== Buttons ===== */
+.btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 16px;
+  border-radius: 14px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  color: white;
+  background: linear-gradient(135deg, #7b2cbf, #9d4edd);
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(155, 77, 255, 0.35);
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+/* Open Button */
+.openBtn {
+  width: auto;
+  padding: 16px 40px;
+  border-radius: 40px;
+}
+
+/* Logout Button */
+.logoutBtn {
+  background: linear-gradient(135deg, #5a189a, #7b2cbf);
+}
+
+/* ===== Link Button ===== */
+.linkBtn {
+  margin-top: 14px;
+  background: none;
+  border: none;
+  color: #c77dff;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.linkBtn:hover {
+  color: #ffffff;
+}
+
+/* ===== Dashboard Text ===== */
+.dashboard p {
+  margin-bottom: 15px;
+  color: #e0aaff;
+}
